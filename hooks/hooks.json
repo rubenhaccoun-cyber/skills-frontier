@@ -1,0 +1,19 @@
+{
+  "description": "Contrôle la source des skills et plugins avant leur installation",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash|mcp__terminal__run_in_terminal",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3",
+            "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/garde_skills.py", "hook"],
+            "timeout": 20,
+            "statusMessage": "Contrôle des sources de skills"
+          }
+        ]
+      }
+    ]
+  }
+}

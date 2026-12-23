@@ -1,0 +1,14 @@
+{
+  "name": "garde-skills",
+  "description": "Vérifie chaque skill ou plugin avant son installation : refuse les sources piégées connues et demande confirmation pour les dépôts douteux. Listes mises à jour chaque jour.",
+  "author": { "name": "Ruben Haccoun" },
+  "keywords": ["securite", "skills", "malware"],
+  "userConfig": {
+    "osm_key": {
+      "type": "string",
+      "title": "Clé OpenSourceMalware (facultatif)",
+      "description": "Ta propre clé gratuite, créée sur opensourcemalware.com. Laisse vide pour t'en passer.",
+      "sensitive": true
+    }
+  }
+}
