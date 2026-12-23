@@ -6,7 +6,7 @@ description: Vérifie si la source d'un skill ou d'un plugin (dépôt GitHub, UR
 Lance cette commande, avec la source donnée par l'utilisateur à la place de `SOURCE` :
 
 ```bash
-CLAUDE_PLUGIN_DATA="${CLAUDE_PLUGIN_DATA}" python3 "${CLAUDE_PLUGIN_ROOT}/scripts/garde_skills.py" 'SOURCE'
+CLAUDE_PLUGIN_DATA="${CLAUDE_PLUGIN_DATA}" python3 "${CLAUDE_PLUGIN_ROOT}/scripts/guard_skills.py" 'SOURCE'
 ```
 
 Pour forcer la mise à jour des listes, remplace `'SOURCE'` par `maj`.

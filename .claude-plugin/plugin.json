@@ -1,5 +1,5 @@
 {
-  "name": "garde-skills",
+  "name": "guard-skills",
   "description": "Vérifie chaque skill ou plugin avant son installation : refuse les sources piégées connues et demande confirmation pour les dépôts douteux. Listes mises à jour chaque jour.",
   "author": { "name": "Ruben Haccoun" },
   "keywords": ["securite", "skills", "malware"],

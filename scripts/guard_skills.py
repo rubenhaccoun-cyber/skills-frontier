@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """Contrôle des sources de skills et de plugins avant leur installation dans Claude Code.
 
-  garde_skills.py maj               retélécharge les listes et réécrit index.json
-  garde_skills.py ajouter <source>  inscrit à la main une source piégée (gardée dans ajouts.txt)
-  garde_skills.py <source> ...      vérifie une source : proprio/depot, URL ou site
-  garde_skills.py hook              mode PreToolUse : lit l'action sur stdin, refuse ou demande
+  guard_skills.py maj               retélécharge les listes et réécrit index.json
+  guard_skills.py ajouter <source>  inscrit à la main une source piégée (gardée dans ajouts.txt)
+  guard_skills.py <source> ...      vérifie une source : proprio/depot, URL ou site
+  guard_skills.py hook              mode PreToolUse : lit l'action sur stdin, refuse ou demande
 
 Verdicts : PIEGE, SUSPECT, INCONNU. INCONNU veut dire "absent des listes", pas "sûr".
 Listes locales (JFrog, URLhaus) : téléchargées à la source, une fois par jour au plus, à la première installation ;
@@ -15,7 +15,7 @@ import calendar, csv, io, json, os, re, subprocess, sys, time
 from concurrent.futures import ThreadPoolExecutor
 from urllib.parse import quote
 
-DOSSIER = os.environ.get('CLAUDE_PLUGIN_DATA') or os.path.expanduser('~/.claude/plugins/data/garde-skills-garde-skills')
+DOSSIER = os.environ.get('CLAUDE_PLUGIN_DATA') or os.path.expanduser('~/.claude/plugins/data/guard-skills-guard-skills')
 CLE_OSM = os.environ.get('CLAUDE_PLUGIN_OPTION_OSM_KEY', '').strip()
 INDEX, AJOUTS = os.path.join(DOSSIER, 'index.json'), os.path.join(DOSSIER, 'ajouts.txt')
 JFROG = 'https://research.jfrog.com/leaderboardcoup-skills-sh-campaign-'

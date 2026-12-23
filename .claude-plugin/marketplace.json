@@ -1,10 +1,10 @@
 {
-  "name": "garde-skills",
+  "name": "guard-skills",
   "description": "Contrôle des skills et plugins avant installation",
   "owner": { "name": "Ruben Haccoun" },
   "plugins": [
     {
-      "name": "garde-skills",
+      "name": "guard-skills",
       "source": "./",
       "description": "Refuse les sources de skills piégées connues et demande confirmation pour les dépôts douteux"
     }
