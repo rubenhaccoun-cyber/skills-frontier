@@ -1,7 +1,8 @@
 {
-  "name": "guard-skills",
+  "name": "skills-frontier",
   "description": "Vérifie chaque skill ou plugin avant son installation : refuse les sources piégées connues et demande confirmation pour les dépôts douteux. Listes mises à jour chaque jour.",
   "author": { "name": "Ruben Haccoun" },
+  "license": "MIT",
   "keywords": ["securite", "skills", "malware"],
   "userConfig": {
     "osm_key": {

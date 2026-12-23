@@ -1,4 +1,4 @@
-# guard-skills
+# skills-frontier
 
 En décembre 2026, JFrog a trouvé 488 dépôts GitHub et 33 sites piégés qui se faisaient passer pour des skills sur skills.sh. J'ai voulu que Claude Code vérifie la source avant d'installer quoi que ce soit, sans avoir à y penser. C'est ce que fait ce plugin.
 
@@ -17,29 +17,29 @@ Une source absente des listes n'est pas forcément saine. Un piège tout neuf ca
 Il faut `python3` et `curl`. Je l'ai testé sur Mac seulement : Linux devrait marcher, Windows je n'en sais rien.
 
 ```bash
-claude plugin marketplace add rubenhaccoun-cyber/guard-skills
+claude plugin marketplace add rubenhaccoun-cyber/skills-frontier
 ```
 
 ```bash
-claude plugin install guard-skills@guard-skills
+claude plugin install skills-frontier@skills-frontier
 ```
 
 Ouvre ensuite une nouvelle session.
 
-La clé OpenSourceMalware est facultative. Elle ajoute une troisième base de signalements, il faut créer la tienne (gratuite) sur [opensourcemalware.com](https://opensourcemalware.com), puis lancer `/plugin configure guard-skills@guard-skills` dans Claude Code pour la coller. Claude Code la garde dans son coffre, pas dans tes réglages.
+La clé OpenSourceMalware est facultative. Elle ajoute une troisième base de signalements, il faut créer la tienne (gratuite) sur [opensourcemalware.com](https://opensourcemalware.com), puis lancer `/plugin configure skills-frontier@skills-frontier` dans Claude Code pour la coller. Claude Code la garde dans son coffre, pas dans tes réglages.
 
 ## Mise à jour
 
 Les listes JFrog et URLhaus se retéléchargent toutes seules, une fois par jour au plus, à la première installation de la journée. Sans réseau, la dernière copie sert.
 
-Le plugin lui-même ne se met pas à jour tout seul par défaut : dans `/plugin`, onglet Marketplaces, active la mise à jour automatique de `guard-skills`.
+Le plugin lui-même ne se met pas à jour tout seul par défaut : dans `/plugin`, onglet Marketplaces, active la mise à jour automatique de `skills-frontier`.
 
 ## Vérifier à la main
 
 Le contrôle porte sur les commandes lancées par Claude. Si tu installes toi-même un skill dans ton terminal, demande d'abord à Claude :
 
 ```text
-/guard-skills:verifier proprio/depot
+/skills-frontier:verifier proprio/depot
 ```
 
 ## Ce qui sort de ta machine
@@ -53,3 +53,7 @@ Le contrôle porte sur les commandes lancées par Claude. Si tu installes toi-m�
 - [OpenSourceMalware](https://opensourcemalware.com), avec ta clé et selon leurs conditions
 
 Le dépôt ne contient aucune de ces listes, ta machine les télécharge directement chez eux.
+
+## Licence
+
+[MIT](LICENSE) : tu peux reprendre le code, le modifier et le partager, sans garantie de ma part.
